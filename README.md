@@ -129,15 +129,7 @@ This will:
 PLATE_MODEL_PATH: str = "pak_india_plate_detector.pt"
 ```
 
----
 
-## GPU Support
-
-In `environment.yml`, replace `cpuonly` with:
-```
-- pytorch::pytorch=2.1.0=py3.10_cuda11.8_cudnn8_0
-```
-And in `utils/ocr_utils.py`, set `gpu=True` in the EasyOCR Reader.
 
 
 
