@@ -1,0 +1,5 @@
+train: /home/anas-maqsood/Downloads/anpr_system/datasets/india_plates/train/images
+val: /home/anas-maqsood/Downloads/anpr_system/datasets/india_plates/valid/images
+
+nc: 1  # Number of classes
+names: ['license_plate']  # Class names

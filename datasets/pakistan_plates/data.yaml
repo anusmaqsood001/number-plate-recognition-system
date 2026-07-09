@@ -1,0 +1,12 @@
+names:
+- License-Plate
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: license-plates-pakistan
+  url: https://universe.roboflow.com/yaml-wdc0r/license-plates-pakistan/dataset/1
+  version: 1
+  workspace: yaml-wdc0r
+test: ../test/images
+train: ../train/images
+val: ../valid/images

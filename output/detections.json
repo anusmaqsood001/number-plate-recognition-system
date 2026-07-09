@@ -1,0 +1,74 @@
+[
+    {
+        "frame_number": 17,
+        "timestamp_seconds": 0.567,
+        "plate_text": "331021472581",
+        "ocr_confidence": 0.414,
+        "vehicle_box": [
+            900,
+            244,
+            1169,
+            524
+        ]
+    },
+    {
+        "frame_number": 33,
+        "timestamp_seconds": 1.1,
+        "plate_text": "PZOZW5",
+        "ocr_confidence": 0.41,
+        "vehicle_box": [
+            898,
+            244,
+            1168,
+            524
+        ]
+    },
+    {
+        "frame_number": 34,
+        "timestamp_seconds": 1.133,
+        "plate_text": "PZOZW5",
+        "ocr_confidence": 0.41,
+        "vehicle_box": [
+            898,
+            244,
+            1168,
+            524
+        ]
+    },
+    {
+        "frame_number": 76,
+        "timestamp_seconds": 2.533,
+        "plate_text": "OZWZ5D",
+        "ocr_confidence": 0.463,
+        "vehicle_box": [
+            901,
+            244,
+            1169,
+            525
+        ]
+    },
+    {
+        "frame_number": 130,
+        "timestamp_seconds": 4.333,
+        "plate_text": "KA2MGGD",
+        "ocr_confidence": 0.353,
+        "vehicle_box": [
+            493,
+            267,
+            855,
+            539
+        ]
+    },
+    {
+        "frame_number": 164,
+        "timestamp_seconds": 5.467,
+        "plate_text": "KKA02MGO9U",
+        "ocr_confidence": 0.531,
+        "vehicle_box": [
+            340,
+            252,
+            844,
+            654
+        ]
+    }
+]

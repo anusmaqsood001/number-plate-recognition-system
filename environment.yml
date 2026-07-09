@@ -1,0 +1,52 @@
+# =============================================================================
+# environment.yml — Conda Environment for ANPR System
+#
+# Setup Instructions:
+#   1. conda env create -f environment.yml
+#   2. conda activate anpr-system
+#   3. Download plate model:
+#      curl -L "https://github.com/Muhammad-Zeerak-Khan/Automatic-License-Plate-Recognition-using-YOLOv8/raw/main/license_plate_detector.pt" -o license_plate_detector.pt
+#   4a. Run via CLI:  python main.py --video your_video.mp4
+#   4b. Run via API:  uvicorn app:app --reload --port 8000
+# =============================================================================
+
+name: anpr-system
+
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  # ── Python ────────────────────────────────────────────────────────────────
+  - python=3.10
+
+  # ── Core Scientific Stack ─────────────────────────────────────────────────
+  - numpy>=1.24.0,<2.0
+  - opencv>=4.8.0
+
+  # ── PyTorch (CPU) ─────────────────────────────────────────────────────────
+  # For GPU support, replace with: pytorch::pytorch=2.1.0=py3.10_cuda11.8_cudnn8_0
+  - pytorch::pytorch=2.1.0
+  - pytorch::torchvision=0.16.0
+  - pytorch::cpuonly
+
+  # ── Pip Dependencies ──────────────────────────────────────────────────────
+  - pip
+  - pip:
+      # YOLOv8 — Object detection framework
+      - ultralytics==8.0.196
+
+      # EasyOCR — License plate text recognition
+      - easyocr==1.7.1
+
+      # FastAPI stack
+      - fastapi==0.104.1
+      - uvicorn[standard]==0.24.0
+      - python-multipart==0.0.6    # Required for FastAPI file uploads
+
+      # Data validation
+      - pydantic==2.5.0
+
+      # Roboflow — dataset download
+      - roboflow==1.1.9
